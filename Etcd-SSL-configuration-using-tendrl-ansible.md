@@ -39,4 +39,4 @@ client-urls can use the HTTPS schema.
 5. Edit the file path for the **etcd_trusted_ca_file** variable. The default value is: 
    /etc/pki/tls/certs/ca-etcd.crt
 
-6. Continue the Web Administration installation process by following the [Tendrl Installation](https://github.com/Tendrl/tendrl-ansible)
+6. Continue the tendrl installation process by following the [Tendrl Installation](https://github.com/Tendrl/tendrl-ansible)
