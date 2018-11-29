@@ -10,7 +10,6 @@ This is achieved through apache redirection configuration and this configuration
   - HTTPS delivery for the tendrl-API, tendrl-UI, and grafana on an IP address on the host.
   - Automatic redirect for all HTTP requests to HTTPS, for tendrl-API,  tendrl-UI, and grafana.
 
-
 ## Pre-requisites:
 
 * `mod_ssl` package installed and the default configurations left unmodified.
