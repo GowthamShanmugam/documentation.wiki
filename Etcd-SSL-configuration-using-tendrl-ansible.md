@@ -8,4 +8,13 @@ The tendrl-ansible installation does not generate and deploy encryption certific
 Before setting up the Transport Layer Security (TLS ) encryption, ensure the following encryption component is generated:
 
 ### Private Keys
-Generate a private key and a client certificate for each storage node and the tendrl server. For more information, see the [Generating self-signed certificates](https://coreos.com/os/docs/latest/generate-self-signed-certificates.html).
+Generate a private key and a client certificate for each storage node and the tendrl server. For more information, see [Generating self-signed certificates](https://coreos.com/os/docs/latest/generate-self-signed-certificates.html). On each tendrl managed storage node, and on the tendrl server, place the PEM-encoded private key and the client/CA certificates in a secure place that is only accessible by the tendrl server’s root user.
+
+### Configuring TLS Encryption
+After generating and placing the TLS certificate files in the preferred directory, update the value of the Ansible variables in the site.yml file with the respective file paths of the certificate files.
+
+In the site.yml file, add and modify the etcd TLS variables.
+
+** etcd_tls_client_auth **: this variable is to enable or disable TLS authentication.
+** etcd_cert_file **: certificate used for SSL/TLS connections to etcd. When this option is turned on, advertise-
+                      client-urls can use the HTTPS schema.
