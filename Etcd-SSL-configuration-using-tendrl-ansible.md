@@ -13,19 +13,19 @@ Generate a private key and a client certificate for each storage node and the te
 ### Configuring TLS Encryption
 After generating and placing the TLS certificate files in the preferred directory, update the value of the Ansible variables in the site.yml file with the respective file paths of the certificate files.
 
-In the site.yml file, add and modify the etcd TLS variables.
+In the **inventory file**, add and modify the etcd TLS variables under **[all:vars]**.
 
-* **etcd_tls_client_auth**: this variable is to enable or disable TLS authentication.
+* **etcd_tls_client_auth**= this variable is to enable or disable TLS authentication.
 
-* **etcd_cert_file**: certificate used for SSL/TLS connections to etcd. When this option is turned on, advertise-
+* **etcd_cert_file**= certificate used for SSL/TLS connections to etcd. When this option is turned on, advertise-
 client-urls can use the HTTPS schema.
 
-* **etcd_key_file**: key for the certificate which must be unencrypted.
+* **etcd_key_file**= key for the certificate which must be unencrypted.
 
-* **etcd_trusted_ca_file**: the trusted Certificate Authority.
+* **etcd_trusted_ca_file**= the trusted Certificate Authority.
 
 #### Configuring TLS
-1. Open the **site.yml** playbook file.
+1. Open the **inventory file** playbook file under **[all:vars]**.
 
 2. Set the value for **etcd_tls_client_auth** variable to **True** for both the Ansible roles: 
    tendrl_server and gluster_servers. By default, the value of this variable is False.
