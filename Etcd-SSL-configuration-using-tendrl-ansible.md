@@ -11,7 +11,7 @@ Before setting up the Transport Layer Security (TLS ) encryption, ensure the fol
 Generate a private key and a client certificate for each storage node and the tendrl server. For more information, see [Generating self-signed certificates](https://coreos.com/os/docs/latest/generate-self-signed-certificates.html). On each tendrl managed storage node, and on the tendrl server, place the PEM-encoded private key and the client/CA certificates in a secure place that is only accessible by the tendrl server’s root user.
 
 ### Configuring TLS Encryption
-After generating and placing the TLS certificate files in the preferred directory, update the value of the Ansible variables in the site.yml file with the respective file paths of the certificate files.
+After generating and placing the TLS certificate files in the preferred directory, update the value of the Ansible variables in the inventory file with the respective file paths of the certificate files.
 
 In the **inventory file**, add and modify the etcd TLS variables under **[all:vars]**.
 
