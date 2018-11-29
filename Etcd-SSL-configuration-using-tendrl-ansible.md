@@ -30,3 +30,13 @@ client-urls can use the HTTPS schema.
 2. Set the value for **etcd_tls_client_auth** variable to **True** for both the Ansible roles: 
    tendrl_server and gluster_servers. By default, the value of this variable is False.
 
+3. Edit the file path for the **etcd_cert_file** variable as per required. The default value is: 
+   /etc/pki/tls/certs/etcd.crt
+
+4. Edit the file path for **etcd_key_file** variable as per required. The default value is: 
+   /etc/pki/tls/private/etcd.key
+
+5. Edit the file path for the **etcd_trusted_ca_file** variable. The default value is: 
+   /etc/pki/tls/certs/ca-etcd.crt
+
+6. Continue the Web Administration installation process by following the [Tendrl Installation](https://github.com/Tendrl/tendrl-ansible)
