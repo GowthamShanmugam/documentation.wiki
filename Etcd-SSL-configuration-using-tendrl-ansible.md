@@ -16,5 +16,6 @@ After generating and placing the TLS certificate files in the preferred director
 In the site.yml file, add and modify the etcd TLS variables.
 
 **etcd_tls_client_auth**: this variable is to enable or disable TLS authentication.
+
 **etcd_cert_file**: certificate used for SSL/TLS connections to etcd. When this option is turned on, advertise-
                       client-urls can use the HTTPS schema.
