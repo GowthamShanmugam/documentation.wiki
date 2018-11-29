@@ -1,5 +1,6 @@
 ## Scope
-
+1. Etcd SSL configuration: 
+   For enabling SSL for etcd follow [Etcd SSL enabling using tendrl-ansible] (https://github.com/GowthamShanmugam/documentation/wiki/Etcd-SSL-configuration-using-tendrl-ansible)
 This configuration enables two scenarios:
 
 1. https delivery for both the API and the UI on an IP address on the host.
