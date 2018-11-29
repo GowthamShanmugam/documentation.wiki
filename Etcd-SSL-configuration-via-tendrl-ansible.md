@@ -1,0 +1,1 @@
+Tendrl supports etcd’s TLS-based security model which supports authentication and encryption of traffic between etcd and Web Administration system components.
