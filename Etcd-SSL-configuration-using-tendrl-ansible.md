@@ -25,3 +25,8 @@ client-urls can use the HTTPS schema.
 **etcd_trusted_ca_file**: the trusted Certificate Authority.
 
 #### Configuring TLS
+1. Open the **site.yml** playbook file.
+
+2. Set the value for **etcd_tls_client_auth** variable to **True** for both the Ansible roles: 
+   tendrl_server and gluster_servers. By default, the value of this variable is False.
+
