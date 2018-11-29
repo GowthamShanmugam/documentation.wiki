@@ -22,4 +22,6 @@ client-urls can use the HTTPS schema.
 
 **etcd_key_file**: key for the certificate which must be unencrypted.
 
-*etcd_trusted_ca_file*: the trusted Certificate Authority.
+**etcd_trusted_ca_file**: the trusted Certificate Authority.
+
+#### Configuring TLS
