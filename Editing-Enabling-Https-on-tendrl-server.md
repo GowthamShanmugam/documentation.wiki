@@ -1,9 +1,9 @@
-## Etcd SSL configuration:
+## 1. Etcd SSL configuration:
 
 For enabling SSL for etcd follow 
 [Etcd SSL enabling using tendrl-ansible](https://github.com/GowthamShanmugam/documentation/wiki/Etcd-SSL-configuration-using-tendrl-ansible)
 
-## Enabling HTTPS for Tendrl-UI, Tendrl-API and Grafana:
+## 2. Enabling HTTPS for Tendrl-UI, Tendrl-API and Grafana:
 
 ### Scope
 This is achieved through apache redirection configuration and this configuration enables two scenarios:
