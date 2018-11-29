@@ -5,10 +5,9 @@
    For enabling SSL for etcd follow 
    [Etcd SSL enabling using tendrl-ansible](https://github.com/GowthamShanmugam/documentation/wiki/Etcd-SSL-configuration-using-tendrl-ansible)
 
-This configuration enables two scenarios:
-
-1. https delivery for both the API and the UI on an IP address on the host.
-2. Automatic redirect for all http requests to https, for both the API and the UI.
+2. **This configuration enables two scenarios**:
+   * https delivery for both the API and the UI on an IP address on the host.
+   * Automatic redirect for all http requests to https, for both the API and the UI.
 
 ## Pre-requisites:
 
