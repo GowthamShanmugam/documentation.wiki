@@ -2,8 +2,8 @@
 
 **Etcd SSL configuration**:
 
-   For enabling SSL for etcd follow 
-   [Etcd SSL enabling using tendrl-ansible](https://github.com/GowthamShanmugam/documentation/wiki/Etcd-SSL-configuration-using-tendrl-ansible)
+For enabling SSL for etcd follow 
+[Etcd SSL enabling using tendrl-ansible](https://github.com/GowthamShanmugam/documentation/wiki/Etcd-SSL-configuration-using-tendrl-ansible)
 
 **Enabling HTTPS for Tendrl-UI, Tendrl-API and Grafana**:
 
