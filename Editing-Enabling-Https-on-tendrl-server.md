@@ -1,13 +1,13 @@
 ## Scope
 
-1. **Etcd SSL configuration**:
+**Etcd SSL configuration**:
 
    For enabling SSL for etcd follow 
    [Etcd SSL enabling using tendrl-ansible](https://github.com/GowthamShanmugam/documentation/wiki/Etcd-SSL-configuration-using-tendrl-ansible)
 
-2. **Enabling HTTPS for Tendrl-UI, Tendrl-API and Grafana**:
+**Enabling HTTPS for Tendrl-UI, Tendrl-API and Grafana**:
 
-   - **This is achieved through apache redirection configuration and this configuration enables two scenarios**:
+This is achieved through apache redirection configuration and this configuration enables two scenarios:
      - HTTPS delivery for the tendrl-API, tendrl-UI, and grafana on an IP address on the host.
      - Automatic redirect for all HTTP requests to HTTPS, for tendrl-API,  tendrl-UI, and grafana.
 
