@@ -41,5 +41,3 @@ After following the steps to enable https, as listed above, update the `/etc/htt
 * Comment out the lines which have the `DocumentRoot`, `ProxyPass` and `ProxyPassReverse` directives.
 
 Thereafter, check if the configuration is valid using `apachectl -t` and reload httpd using `systemctl reload httpd.service`.
-
-Continue the tendrl installation process by following the [Tendrl Installation](https://github.com/Tendrl/tendrl-ansible)
